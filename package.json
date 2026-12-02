@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@babel/code-frame": "^8.1.5"
+  }
+}

@@ -13,10 +13,10 @@ const getAnnouncements = async (request, response) => {
 
 // CREATE announcement
 const createAnnouncement = async (request, response) => {
-    const {title, message, category, datePosted, poster} = request.body;
+    const {title, message, category, poster} = request.body;
 
     try {
-        const announcement = await Announcement.create({title, message, category, datePosted, poster});
+        const announcement = await Announcement.create({title, message, category, poster});
         response.status(200).json(announcement);
     } catch (error) {
         response.status(400).json({error: error.message});

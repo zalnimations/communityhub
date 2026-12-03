@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import ActivityRecord from '../components/ActivityRecord';
+import AnnouncementForm from '../components/AnnouncementForm';
 import AnnouncementRecord from '../components/AnnouncementRecord';
 import EventRecord from '../components/EventRecord';
 
@@ -49,6 +50,7 @@ export const Dashboard = () => {
             <div className="dashboardContent">
                 <div className="announcements">
                     <h3 className="contentTitle">Announcements</h3>
+                    <AnnouncementForm />
                     {announcements && announcements.map((announcement) => 
                         <AnnouncementRecord key={announcement._id} announcement={announcement} />
                     )}

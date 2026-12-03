@@ -17,6 +17,15 @@ nav a.active {
     font-weight: bold;
 }
 
+label, input {
+    display: block;
+}
+
+input {
+    padding: 10px;
+    width: 80%
+}
+
 .dashboardContent {
     display: flex;
     gap: 10px;
@@ -56,4 +65,10 @@ nav a.active {
     display: flex;
     gap: 30px;
     color: rgb(73, 73, 73);
+}
+
+.announcementCreate {
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 20px;
 }

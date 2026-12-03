@@ -44,9 +44,6 @@ export const Dashboard = () => {
 
     return (
         <>
-            <h1>
-                Dashboard
-            </h1>
             <div className="dashboardContent">
                 <div className="announcements">
                     <h3 className="contentTitle">Announcements</h3>

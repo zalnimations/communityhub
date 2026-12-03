@@ -59,6 +59,7 @@ const AnnouncementForm = () => {
 
             <button type="submit">Create Announcement</button>
             {error && <p className="errorMessage">{error}</p>}
+            {}
         </form>
     );
 }

@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { useAuth } from "../components/auth";
+import { useAuth } from "../context/auth";
 
 export const Profile = () => {
     const navigate = useNavigate();

@@ -5,8 +5,8 @@ import { Login } from './pages/Login';
 import { Signup } from './pages/Signup';
 import { NotFound } from './components/NotFound';
 import { NavBar } from './components/NavBar';
-import { AuthProvider } from './components/auth';
-import { RequireAuth } from './components/requireAuth';
+import { AuthProvider } from './context/auth';
+import { RequireAuth } from './context/requireAuth';
 
 function App() {
   return (

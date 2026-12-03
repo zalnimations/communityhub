@@ -1,0 +1,59 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+nav {
+    background-color: rgb(75, 70, 60);
+    padding: 16px;
+}
+
+nav a {
+    margin-right: 16px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a.active {
+    font-weight: bold;
+}
+
+.dashboardContent {
+    display: flex;
+    gap: 10px;
+}
+
+.dashboardVertical {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%
+}
+
+.contentTitle {
+    padding-left: 10px;
+}
+
+.announcements {
+    width: 50%;
+}
+
+.activities, .announcements, .events {
+    background-color: rgb(223, 223, 223);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 5px;
+}
+
+.activityRecord, .announcementRecord, .eventRecord {
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.activityDetails, .announcementDetails, .eventDetails {
+    display: flex;
+    gap: 30px;
+    color: rgb(73, 73, 73);
+}

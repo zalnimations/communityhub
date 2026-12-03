@@ -10,7 +10,7 @@ export const Dashboard = () => {
 
     useEffect(() => {
         const fetchActivities = async () => {
-            const response = await fetch('http://localhost:4000/api/activities');
+            const response = await fetch('https://api-indol-zeta-62.vercel.app/api/activities');
             const json = await response.json();
 
             if (response.ok) {
@@ -19,7 +19,7 @@ export const Dashboard = () => {
         }
 
         const fetchAnnouncements = async () => {
-            const response = await fetch('http://localhost:4000/api/announcements');
+            const response = await fetch('https://api-indol-zeta-62.vercel.app/api/announcements');
             const json = await response.json();
 
             if (response.ok) {
@@ -28,7 +28,7 @@ export const Dashboard = () => {
         }
 
         const fetchEvents = async () => {
-            const response = await fetch('http://localhost:4000/api/events');
+            const response = await fetch('https://api-indol-zeta-62.vercel.app/api/events');
             const json = await response.json();
 
             if (response.ok) {
